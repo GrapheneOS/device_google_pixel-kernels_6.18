@@ -42,6 +42,7 @@ kernel/drivers/usb/serial/usbserial.ko
 kernel/drivers/usb/serial/ftdi_sio.ko
 kernel/drivers/ptp/ptp.ko
 kernel/drivers/power/sequencing/pwrseq-core.ko
+kernel/drivers/firmware/arm_scmi/transports/scmi_transport_virtio.ko
 kernel/drivers/perf/dwc_pcie_pmu.ko
 kernel/drivers/android/binder/rust_binder.ko
 kernel/drivers/pps/pps_core.ko
@@ -50,11 +51,6 @@ kernel/drivers/bluetooth/btsdio.ko
 kernel/drivers/bluetooth/btbcm.ko
 kernel/drivers/bluetooth/btqca.ko
 kernel/drivers/thunderbolt/thunderbolt.ko
-kernel/drivers/hwtracing/coresight/coresight.ko
-kernel/drivers/hwtracing/coresight/coresight-funnel.ko
-kernel/drivers/hwtracing/coresight/coresight-replicator.ko
-kernel/drivers/hwtracing/coresight/coresight-etm4x.ko
-kernel/drivers/hwtracing/coresight/coresight-trbe.ko
 kernel/drivers/gnss/gnss.ko
 kernel/net/8021q/8021q.ko
 kernel/net/vmw_vsock/vmw_vsock_virtio_transport.ko
